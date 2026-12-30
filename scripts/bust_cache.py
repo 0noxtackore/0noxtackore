@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Bump cache-bust query param on raw.githubusercontent.com image URLs in README.md.
 
 GitHub proxies images through camo which caches aggressively. Adding a changing
@@ -15,7 +15,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 URL_RE = re.compile(
-    r'src="(https://raw\.githubusercontent\.com/OnoxIntel/Onoxintel/main/([^"?]+)(?:\?[^"]*)?)"'
+    r'src="(https://raw\.githubusercontent\.com/0noxtackore/Onoxintel/main/([^"?]+)(?:\?[^"]*)?)"'
 )
 
 
@@ -33,7 +33,7 @@ def main():
     def bust(m):
         filename = m.group(2)
         v = file_version(filename)
-        url = f"https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/{filename}?v={v}"
+        url = f"https://raw.githubusercontent.com/0noxtackore/Onoxintel/main/{filename}?v={v}"
         return f'src="{url}"'
 
     new = URL_RE.sub(bust, text)

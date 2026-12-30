@@ -13,7 +13,7 @@ import sys
 
 import requests
 
-USERNAME = os.environ.get("GH_PROFILE_USER", "OnoxIntel")
+USERNAME = os.environ.get("GH_PROFILE_USER", "0noxtackore")
 README_PATH = os.path.join(os.path.dirname(__file__), "..", "README.md")
 MAX_PROJECTS = int(os.environ.get("MAX_RECENT_PROJECTS", "6"))
 # Orden curado: "a,b,c". Los primeros de esta lista se muestran primero
