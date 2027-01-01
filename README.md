@@ -1,7 +1,7 @@
 <div align="center">
 
 <h3><code>0noxtackore@github ~ $ ./contributions.sh</code></h3>
-<img src="https://raw.githubusercontent.com/0noxtackore/Onoxintel/main/contrib-heatmap.svg?v=ac819302e9ad" width="860" alt="0noxtackore's GitHub contribution graph — auto-refreshed daily" />
+<img src="https://raw.githubusercontent.com/0noxtackore/Onoxintel/main/contrib-heatmap.svg?v=17cc91205203" width="860" alt="0noxtackore's GitHub contribution graph — auto-refreshed daily" />
 
 <br>
 <br>
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td valign="top"><img src="https://raw.githubusercontent.com/0noxtackore/Onoxintel/main/avi-ascii.svg?v=6f5e57dddd0e" width="420" alt="0noxtackore — ASCII portrait" /></td>
-<td valign="top"><img src="https://raw.githubusercontent.com/0noxtackore/Onoxintel/main/stats.svg?v=ea4dbaa02834" width="420" alt="0noxtackore's GitHub streak and contribution stats — auto-refreshed daily" /></td>
+<td valign="top"><img src="https://raw.githubusercontent.com/0noxtackore/Onoxintel/main/stats.svg?v=19277eb7d36d" width="420" alt="0noxtackore's GitHub streak and contribution stats — auto-refreshed daily" /></td>
 </tr>
 </table>
 
